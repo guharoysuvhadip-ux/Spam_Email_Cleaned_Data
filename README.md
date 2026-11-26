@@ -25,26 +25,31 @@ This Google Colab notebook cleans a spam/ham email dataset, explores it, and tra
 • 🔤 CountVectorizer turns each email into word counts, giving 500,886 features.
 • ✂️ Train/test split is 70/30 (135,696 training rows, 58,156 test rows, random_state=100).
 🏋️ 6. Model Training and Results
+
 Model
 Accuracy
 Precision
 Recall
+
 F1
 🧠 MLP neural network (100, 50)
 0.98
 0.96
 0.99
 0.98
+
 📘 Multinomial Naive Bayes
 0.963
 0.980
 0.941
 0.960
+
 📙 Bernoulli Naive Bayes
 0.891
 0.838
 0.952
 0.892
+
 • 🏆 The MLP scores best overall but took about 8 minutes, and the log shows its training was interrupted by the user before it fully converged.
 • ⚡ Multinomial Naive Bayes trains in about a third of a second, is nearly as accurate, and has the highest precision, so it blocks the fewest legitimate emails.
 • 📉 Bernoulli Naive Bayes is the weakest, with the lowest precision.
@@ -57,24 +62,3 @@ F1
 • 🔁 The duplicate removal mistake means any duplicates are still in the data the models see.
 
 
-
-Model
-Accuracy
-Precision
-Recall
-F1
-🧠 MLP neural network (100, 50)
-0.98
-0.96
-0.99
-0.98
-📘 Multinomial Naive Bayes
-0.963
-0.980
-0.941
-0.960
-📙 Bernoulli Naive Bayes
-0.891
-0.838
-0.952
-0.892
