@@ -30,8 +30,8 @@ Model
 Accuracy
 Precision
 Recall
-
 F1
+
 🧠 MLP neural network (100, 50)
 0.98
 0.96
