@@ -55,3 +55,26 @@ F1
 • 🧪 CountVectorizer is fitted on all the data before the split, which is slightly optimistic. Splitting first would be safer.
 • ⚖️ The split isn’t stratified, though the classes are close to balanced (about 47% spam).
 • 🔁 The duplicate removal mistake means any duplicates are still in the data the models see.
+
+
+
+Model
+Accuracy
+Precision
+Recall
+F1
+🧠 MLP neural network (100, 50)
+0.98
+0.96
+0.99
+0.98
+📘 Multinomial Naive Bayes
+0.963
+0.980
+0.941
+0.960
+📙 Bernoulli Naive Bayes
+0.891
+0.838
+0.952
+0.892
